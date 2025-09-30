@@ -34,7 +34,7 @@ allowVolumeExpansion: true
 parameters:
   backend: "pure_block"
 ---
-Kind: Storageclass
+kind: StorageClass
 apiVersion: storage.k8s.io/v1
 metadata:
    name: px-fb-nfsv4-retain
